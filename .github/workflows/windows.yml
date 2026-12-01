@@ -1,0 +1,25 @@
+name: Windows demo
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+jobs:
+  player:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.2'
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - run: flutter test integration_test -d windows
+      - run: choco install ffmpeg -y --no-progress
+      - run: ./scripts/build-windows.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tvsi-player-windows-x64
+          path: build/demo/tvsi-player-windows-x64.zip
+          if-no-files-found: error

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Линии степи",
+    "category": "Ландшафты",
+    "seconds": 9,
+    "url": "steppe.mp4",
+    "bytes": 3760996,
+    "sha256": "aa7ddf26abf8aaa814448f45b446cf4102ca8ed336f691e39b02482bb03709c9"
+  },
+  {
+    "title": "На связи",
+    "category": "Реклама",
+    "seconds": 6,
+    "url": "pulse.mp4",
+    "bytes": 166455,
+    "sha256": "b22c90db0738745e5bda037310e811aa627e162a67400a172110d6c167e0d89b"
+  },
+  {
+    "title": "Течение",
+    "category": "Ландшафты",
+    "seconds": 8,
+    "url": "river.mp4",
+    "bytes": 3163091,
+    "sha256": "91a00d7e182c4db0ad8478d99da781d2510483484c4dde7f331e476dacdca43f"
+  },
+  {
+    "title": "Вечер джаза",
+    "category": "Афиша",
+    "seconds": 7,
+    "url": "sound.mp4",
+    "bytes": 64745,
+    "sha256": "140c9e00264ed928100f02ca31df4dc2717fb75f2aecb73ec66cf29c8bf36fdc"
+  }
+]
